@@ -1,0 +1,6 @@
+
+
+# Automatically ignored large files (>100MB)
+libcef.dll
+ax.py
+locales
